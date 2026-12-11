@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ashraful6400-dotcom.github.io/good-life-homeo-care-website/sitemap.xml
