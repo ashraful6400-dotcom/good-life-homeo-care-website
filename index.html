@@ -28,7 +28,95 @@
 <meta name="theme-color" content="#032830">
 <link rel="icon" href="assets/logo-white.webp" type="image/webp">
 <script>document.documentElement.classList.add("js");</script>
-<style>@font-face{font-family:"Li Ador Noirrit";src:url("assets/fonts/Li_Ador_Noirrit_Regular.woff2") format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"Li Ador Noirrit";src:url("assets/fonts/Li_Ador_Noirrit_SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"Li Ador Noirrit";src:url("assets/fonts/Li_Ador_Noirrit_Bold.woff2") format("woff2");font-weight:700 800;font-display:swap}</style>
+<style>@font-face{font-family:"Li Ador Noirrit";src:url("assets/fonts/Li_Ador_Noirrit_Regular.woff2") format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"Li Ador Noirrit";src:url("assets/fonts/Li_Ador_Noirrit_SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"Li Ador Noirrit";src:url("assets/fonts/Li_Ador_Noirrit_Bold.woff2") format("woff2");font-weight:700 800;font-display:swap}
+/* ===== V2 header + hero (approved 30 Dec 2026) ===== */
+.v2-utility{background:#032830;color:#cfe3d8;font-size:13.5px}
+.v2-utility .wrap{display:flex;justify-content:space-between;align-items:center;height:36px}
+.v2-utility .u-left{display:flex;gap:22px}
+.v2-utility span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.v2-utility a{font-weight:700;color:#fff}
+header.v2-header{position:sticky;top:0;background:#fff;border-bottom:1px solid #dde7dd;z-index:90;box-shadow:none}
+header.v2-header.scrolled{box-shadow:0 6px 18px rgba(6,54,66,.08)}
+.v2-header-in{display:flex;align-items:center;justify-content:space-between;height:74px;gap:28px}
+.v2-logo img{height:46px;width:auto;display:block}
+.v2-nav{display:flex;gap:30px;white-space:nowrap;font-size:16px;font-weight:600;color:#063642}
+.v2-nav a{padding:6px 0;border-bottom:2px solid transparent;color:#063642}
+.v2-nav a:hover,.v2-nav a.active{border-color:#178a4c;color:#12703d;text-decoration:none}
+.v2-header-cta{white-space:nowrap;display:inline-flex;align-items:center;gap:9px;background:#178a4c;color:#fff!important;font-weight:700;font-size:15.5px;padding:12px 22px;border-radius:999px;box-shadow:0 8px 20px rgba(23,138,76,.28)}
+.v2-burger{display:none;background:none;border:none;color:#063642;cursor:pointer;padding:8px}
+.v2-hero{position:relative;background:linear-gradient(180deg,#f4faf5 0%,#eef6f0 58%,#e8f2e9 100%);overflow:hidden}
+.v2-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 340px at 88% -60px,rgba(185,227,110,.35),transparent 65%),radial-gradient(480px 320px at -80px 110%,rgba(10,85,104,.10),transparent 65%)}
+.v2-hero::after{content:"";position:absolute;inset:0;opacity:.5;background-image:radial-gradient(rgba(10,85,104,.14) 1.2px,transparent 1.2px);background-size:26px 26px;mask-image:linear-gradient(90deg,transparent 55%,#000 100%);-webkit-mask-image:linear-gradient(90deg,transparent 55%,#000 100%)}
+.v2-hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.06fr .94fr;gap:60px;align-items:center;padding:52px 24px 46px}
+.v2-badge{display:inline-block;white-space:nowrap;background:#fff;border:1px solid #dde7dd;color:#0a5568;font-size:13.5px;font-weight:700;padding:7px 15px;border-radius:999px;box-shadow:0 6px 18px rgba(6,54,66,.08)}
+.v2-badge i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#178a4c;margin-right:8px;vertical-align:1px}
+.v2-hero h1{font-size:45px;line-height:1.3;font-weight:800;color:#063642;margin:20px 0 16px;letter-spacing:-.01em;font-family:"Li Ador Noirrit",sans-serif}
+.v2-hero h1 .hl{color:#12703d;background:linear-gradient(transparent 62%,rgba(185,227,110,.5) 62%,rgba(185,227,110,.5) 92%,transparent 92%);white-space:nowrap;padding:0 2px}
+.v2-sub{font-size:17.5px;color:#54686a;max-width:540px;line-height:1.7}
+.v2-sub b{color:#063642}
+.v2-chips{display:flex;gap:12px;margin:26px 0 28px;flex-wrap:wrap}
+.v2-chip{white-space:nowrap;background:#fff;border:1px solid #dde7dd;border-radius:14px;padding:12px 16px;box-shadow:0 6px 18px rgba(6,54,66,.08)}
+.v2-chip .k{font-size:12.5px;font-weight:700;letter-spacing:.06em;color:#0a5568;text-transform:uppercase}
+.v2-chip .v{font-size:17px;font-weight:800;color:#063642;line-height:1.35;white-space:nowrap}
+.v2-chip .star{color:#e8a13a}
+.v2-cta-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.v2-btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16.5px;padding:15px 28px;border-radius:999px}
+.v2-btn-wa{background:#178a4c;color:#fff!important;box-shadow:0 12px 26px rgba(23,138,76,.32)}
+.v2-btn-call{background:#fff;color:#063642!important;border:1.5px solid #c9dcd2}
+.v2-cta-note{margin-top:14px;font-size:14px;color:#54686a;display:flex;align-items:center;gap:8px}
+.v2-cta-note i{width:7px;height:7px;border-radius:50%;background:#178a4c;flex:none}
+.v2-photo-card{background:#fff;border:1px solid #dde7dd;border-radius:22px;padding:14px 14px 0;box-shadow:0 18px 44px rgba(6,54,66,.13);max-width:430px;justify-self:end;width:100%;margin:0}
+.v2-photo-card .ph{position:relative;border-radius:15px;overflow:hidden}
+.v2-photo-card .ph img{display:block;width:100%;height:372px;object-fit:cover;object-position:center 18%}
+.v2-rating-badge{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.96);border-radius:12px;padding:8px 13px;box-shadow:0 6px 18px rgba(6,54,66,.08);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.v2-rating-badge .g{font-weight:800;font-size:17px;color:#063642}
+.v2-rating-badge .s{color:#e8a13a;font-size:13px;letter-spacing:1px;display:block;line-height:1.2}
+.v2-rating-badge .t{font-size:12px;color:#54686a;font-weight:600;line-height:1.25;white-space:nowrap}
+.v2-caption{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 8px 17px}
+.v2-caption .name{font-size:20px;font-weight:800;color:#063642;line-height:1.3}
+.v2-caption .title{font-size:14.5px;color:#12703d;font-weight:700}
+.v2-avail{text-align:right;font-size:13.5px;color:#54686a;line-height:1.45;flex:none}
+.v2-avail b{color:#063642;display:flex;align-items:center;gap:7px;justify-content:flex-end;font-size:14px}
+.v2-avail .dot{width:8px;height:8px;border-radius:50%;background:#178a4c;flex:none}
+.v2-trust{background:#fff;border-top:1px solid #dde7dd;border-bottom:1px solid #dde7dd}
+.v2-trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.v2-trust-item{display:flex;gap:14px;align-items:flex-start;padding:22px 24px;border-left:1px solid #dde7dd}
+.v2-trust-item:first-child{border-left:none;padding-left:0}
+.v2-trust-item .ic{width:44px;height:44px;flex:none;border-radius:12px;background:#eef6f0;display:grid;place-items:center}
+.v2-trust-item .tt{font-weight:800;color:#063642;font-size:16px;line-height:1.35}
+.v2-trust-item .td{font-size:13.5px;color:#54686a;line-height:1.5}
+@media(max-width:900px){
+ .v2-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 24px 16px;border-bottom:1px solid #dde7dd;box-shadow:0 18px 44px rgba(6,54,66,.13)}
+ .v2-nav.open{display:flex}
+ .v2-nav a{padding:12px 0;border-bottom:1px solid #eef6f0}
+ .v2-burger{display:block}
+ .v2-hero-grid{grid-template-columns:1fr;gap:28px}
+ .v2-photo-card{justify-self:stretch;max-width:none}
+}
+@media(max-width:640px){
+ .v2-utility{display:none}
+ .v2-header-in{height:60px}
+ .v2-logo img{height:38px}
+ .v2-header-cta{padding:10px 17px;font-size:14.5px}
+ .v2-hero-grid{gap:20px;padding:22px 18px 24px}
+ .v2-hero h1{font-size:28px;margin:13px 0 9px}
+ .v2-sub{font-size:15.5px}
+ .v2-chips{gap:9px;margin:19px 0 20px}
+ .v2-chip{padding:9px 12px;border-radius:12px;flex:1}
+ .v2-chip .k{font-size:11px}
+ .v2-chip .v{font-size:14.5px}
+ .v2-cta-row{gap:10px}
+ .v2-btn{flex:1;justify-content:center;padding:14px 10px;font-size:15.5px}
+ .v2-cta-note{font-size:13px}
+ .v2-photo-card .ph img{height:205px}
+ .v2-caption{padding:12px 6px 13px}.v2-caption .name{font-size:17.5px}.v2-avail{font-size:12.5px}
+ .v2-trust-grid{grid-template-columns:1fr 1fr}
+ .v2-trust-item{padding:16px 14px;border-top:1px solid #dde7dd}
+ .v2-trust-item:first-child{padding-left:14px}
+ .v2-trust-item:nth-child(odd){border-left:none;padding-left:0}
+ .v2-trust-item:nth-child(-n+2){border-top:none}
+}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "@id": "https://goodlifehomeocare.com/#clinic", "url": "https://goodlifehomeocare.com/", "name": "Good Life Homeo Care", "alternateName": "গুড লাইফ হোমিও কেয়ার", "description": "Homeopathic doctor and homeopathic treatment in Rajshahi, near New Bus Terminal. রাজশাহীতে হোমিওপ্যাথি চিকিৎসা ও হোমিও ডাক্তারের পরামর্শ — শিশু, নারী ও বয়স্কসহ সব বয়সের রোগীর জন্য, প্রতিটি রোগীর জন্য আলাদাভাবে ওষুধ তৈরি করা হয়।", "slogan": "সুস্থতা আসুক প্রাকৃতিক যত্নে", "telephone": "+8801990262929", "email": "goodlifehomeocare@gmail.com", "image": "https://goodlifehomeocare.com/assets/medicine-drop-poster.jpg", "logo": "https://goodlifehomeocare.com/assets/logo-white.png", "hasMap": "https://www.google.com/maps/search/?api=1&query=Good%20Life%20Homeo%20Care%20CJ33%2BGGM%20New%20Bus%20terminal%20Rajshahi", "address": {"@type": "PostalAddress", "streetAddress": "CJ33+GGM, New Bus Terminal", "addressLocality": "Rajshahi", "addressRegion": "Rajshahi", "addressCountry": "BD"}, "areaServed": [{"@type": "City", "name": "Rajshahi"}, {"@type": "Country", "name": "Bangladesh"}], "openingHours": "Sa-Th 09:00-17:00", "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "17:00"}, "contactPoint": {"@type": "ContactPoint", "telephone": "+8801990262929", "contactType": "appointments", "areaServed": "BD", "availableLanguage": ["bn", "en"]}, "availableService": [{"@type": "MedicalProcedure", "name": "First homeopathic consultation"}, {"@type": "MedicalProcedure", "name": "Follow-up homeopathic consultation"}, {"@type": "MedicalProcedure", "name": "Homeopathic consultation for acute problems"}, {"@type": "MedicalProcedure", "name": "Homeopathic consultation for chronic problems"}, {"@type": "MedicalProcedure", "name": "Child homeopathic consultation"}, {"@type": "MedicalProcedure", "name": "Women and elderly homeopathic consultation"}], "founder": {"@type": "Person", "name": "Md Ashraful Islam", "alternateName": "মোঃ আশরাফুল ইসলাম", "jobTitle": "Homeopath (DHMC)"}, "sameAs": ["https://www.facebook.com/goodlifehomeocare", "https://www.instagram.com/goodlifehomeocare", "https://www.tiktok.com/@goodlifehomeocare", "https://www.youtube.com/@GoodLifeHomeoCare", "https://x.com/goodlifehomeo", "https://www.linkedin.com/company/goodlifehomeocare"]}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://goodlifehomeocare.com/#webpage", "url": "https://goodlifehomeocare.com/", "name": "Homeopathic Doctor in Rajshahi | হোমিও ডাক্তার রাজশাহী — Good Life Homeo Care", "description": "রাজশাহীর নিউ বাস টার্মিনালে হোমিওপ্যাথি চিকিৎসা ও হোমিও ডাক্তারের পরামর্শ — Good Life Homeo Care।", "inLanguage": "bn-BD", "about": {"@id": "https://goodlifehomeocare.com/#clinic"}, "primaryImageOfPage": "https://goodlifehomeocare.com/assets/medicine-drop-poster.jpg"}
@@ -493,53 +581,55 @@ footer nav a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
-<header><div class="nav">
-  <a class="logo logo-crop" href="#top" aria-label="Good Life Homeo Care — Homeopathic Doctor in Rajshahi"><img src="assets/logo-white.webp" alt="Good Life Homeo Care লোগো — রাজশাহীতে হোমিওপ্যাথি চিকিৎসা" width="1200" height="1200" fetchpriority="high"></a>
-  <button class="menu-btn" id="menuBtn" aria-label="মেনু খুলুন" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <nav id="mainNav" aria-label="প্রধান মেনু">
-    <a href="#medicine">ওষুধ তৈরি</a><a href="#services">সেবা</a><a href="#reviews">রিভিউ</a>
-    <a href="#videos">ভিডিও</a><a href="#articles">স্বাস্থ্য লেখা</a><a href="#faq">জিজ্ঞাসা</a><a href="#contact">যোগাযোগ</a>
+<div class="v2-utility"><div class="wrap">
+  <div class="u-left">
+    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#b9e36e" stroke-width="2.4" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>নিউ বাস টার্মিনাল, রাজশাহী</span>
+    <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#b9e36e" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>শনি–বৃহস্পতি · সকাল ৯টা – বিকেল ৫টা</span>
+  </div>
+  <a href="tel:+8801990262929">সিরিয়াল: 01990-262929</a>
+</div></div>
+<header class="v2-header"><div class="wrap v2-header-in">
+  <a class="v2-logo" href="#top" aria-label="Good Life Homeo Care — রাজশাহীতে হোমিওপ্যাথি চেম্বার"><img src="assets/logo-color-trim.png" alt="Good Life Homeo Care লোগো" width="845" height="334" fetchpriority="high"></a>
+  <button class="v2-burger" id="menuBtn" aria-label="মেনু খুলুন" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="v2-nav" id="mainNav" aria-label="প্রধান মেনু">
+    <a href="#services">সেবা</a><a href="#practitioner">পরিচিতি</a><a href="#reviews">রিভিউ</a><a href="#articles">স্বাস্থ্য লেখা</a><a href="#contact">যোগাযোগ</a>
   </nav>
-  <a class="btn btn-wa btn-call-nav" href="tel:+8801990262929">01990-262929</a>
+  <a class="v2-header-cta" href="https://wa.me/8801990262929" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>সিরিয়াল নিন</a>
 </div></header>
 <main id="main">
-<div class="hero" id="top"><div class="wrap">
+<section class="v2-hero" id="top" aria-label="Good Life Homeo Care — রাজশাহীতে হোমিওপ্যাথি চেম্বার ও অনলাইন পরামর্শ"><div class="wrap v2-hero-grid">
   <div>
-    <p class="eyebrow">রাজশাহীতে হোমিওপ্যাথিক পরামর্শ · নিউ বাস টার্মিনাল</p>
-    <h1>সুস্থতা আসুক <span class="mark">প্রাকৃতিক যত্নে</span></h1>
-    <p class="lead">রাজশাহীতে হোমিওপ্যাথি চিকিৎসার জন্য Good Life Homeo Care-এ রোগীর কথা বিস্তারিত শুনে হোমিও ডাক্তারের পরামর্শ দেওয়া হয়, প্রতিটি রোগীর জন্য আলাদাভাবে ওষুধ তৈরি হয়। শিশু, নারী ও বয়স্ক — সবার জন্য।</p>
-    <p class="en" lang="en">Good Life Homeo Care — homeopathy chamber near New Bus Terminal, Rajshahi; online consultation across Bangladesh.</p>
-    <div class="hero-cta">
-      <a class="btn btn-wa" target="_blank" rel="noopener" id="heroWa" href="https://wa.me/8801990262929">WhatsApp-এ অ্যাপয়েন্টমেন্ট নিন</a>
-      <a class="btn btn-outline" href="tel:+8801990262929">কল করুন: 01990-262929</a>
+    <span class="v2-badge"><i></i>গুড লাইফ হোমিও কেয়ার · রাজশাহী</span>
+    <h1>রাজশাহীতে <span class="hl">হোমিওপ্যাথি চেম্বার</span><br>ও অনলাইন পরামর্শ</h1>
+    <p class="v2-sub">নিউ বাস টার্মিনালে সরাসরি চেম্বার, আর <b>সারা দেশ থেকে অনলাইনে</b> পরামর্শ। রোগীর কথা বিস্তারিত শুনে প্রতিটি রোগীর জন্য আলাদাভাবে ওষুধ তৈরি করা হয়।</p>
+    <div class="v2-chips">
+      <div class="v2-chip"><div class="k">পরামর্শ ফি</div><div class="v">১০০০ টাকা</div></div>
+      <div class="v2-chip"><div class="k">চেম্বার সময়</div><div class="v">শনি–বৃহস্পতি ৯–৫</div></div>
+      <div class="v2-chip"><div class="k">Google রেটিং</div><div class="v"><span class="star">★</span> ৫.০ (৪ রিভিউ)</div></div>
     </div>
-    <p class="live-badge"><span class="dot" id="openDot"></span><span id="openText">চেম্বারের সময়: সকাল ৯টা – বিকেল ৫টা · শুক্রবার বন্ধ</span></p>
-    <span class="season-chip"><span class="snow" aria-hidden="true">❄</span> শীত এসেছে — <a href="#winter-article">শীতে সুস্থ থাকার লেখাটি পড়ুন →</a></span>
+    <div class="v2-cta-row">
+      <a class="v2-btn v2-btn-wa" id="heroWa" href="https://wa.me/8801990262929" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>WhatsApp-এ সিরিয়াল</a>
+      <a class="v2-btn v2-btn-call" href="tel:+8801990262929"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#063642" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 2z"/></svg>01990-262929</a>
+    </div>
+    <p class="v2-cta-note"><i></i>ফি-এর সঙ্গে ১ মাসের ওষুধ অন্তর্ভুক্ত · শুক্রবার বন্ধ</p>
   </div>
-  <div class="hero-media">
-    <a class="hero-review-badge" href="#reviews" aria-label="Google রেটিং ৫.০, Google প্রোফাইলে ৪টি রিভিউ — রোগীদের কথা পড়ুন"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.1A11.99 11.99 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.27 14.29A7.2 7.2 0 0 1 4.89 12c0-.8.14-1.57.38-2.29V6.61H1.29a12 12 0 0 0 0 10.78l3.98-3.1z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42A11.98 11.98 0 0 0 12 0 11.99 11.99 0 0 0 1.29 6.61l3.98 3.1C6.22 6.86 8.87 4.75 12 4.75z"/></svg><span><b><span class="stars stars-anim" aria-hidden="true">★★★★★</span> <span class="count-up">৫.০</span> Google রেটিং</b><small>Google প্রোফাইলে ৪টি রিভিউ →</small></span></a>
-    <img class="hero-vial" src="assets/medicine-vial.webp" alt="সবুজ গাছের পাশে হাতে ধরা হোমিওপ্যাথিক ওষুধের শিশি — Good Life Homeo Care, রাজশাহী" width="800" height="1063" fetchpriority="high" decoding="async">
-    <figure class="hero-video">
-      <video id="heroVideo" autoplay muted loop playsinline preload="metadata" width="540" height="960" poster="assets/medicine-drop-clean.webp" aria-label="রোগীর জন্য শিশিতে ফোঁটা ফোঁটা করে হোমিও ওষুধ তৈরি হচ্ছে">
-        <source src="assets/hero-video.mp4" type='video/mp4; codecs="avc1.4D401F"'>
-        <source src="assets/hero-video.webm" type='video/webm; codecs="vp9"'>
-      </video>
-      <figcaption>রোগীর জন্য ওষুধ তৈরি হচ্ছে</figcaption>
-    </figure>
-  </div>
-</div></div>
-
-<div class="trust" aria-label="চেম্বারের যাচাইযোগ্য তথ্য"><div class="wrap">
-  <div class="item"><p class="label">Google রেটিং</p><p class="value"><span class="stars stars-anim" aria-hidden="true">★★★★★</span> <span class="count-up">৫.০</span></p><p class="sub">Google প্রোফাইলে ৪টি রিভিউ</p></div>
-  <div class="item"><p class="label">খোলার সময়</p><p class="value">সকাল ৯টা – বিকেল ৫টা</p><p class="sub">শনি–বৃহস্পতি · শুক্রবার বন্ধ</p></div>
-  <div class="item"><p class="label">ঠিকানা</p><p class="value">নিউ বাস টার্মিনাল, রাজশাহী</p><p class="sub">CJ33+GGM</p></div>
-  <div class="item"><p class="label">অ্যাপয়েন্টমেন্ট</p><p class="value"><a href="tel:+8801990262929" style="color:var(--ink)">01990-262929</a></p><p class="sub">কল অথবা WhatsApp</p></div>
-</div></div>
-
-<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
-  <span>হোমিওপ্যাথি চিকিৎসা <i></i></span><span>শিশুদের যত্ন <i></i></span><span>নারীদের যত্ন <i></i></span><span>বয়স্কদের যত্ন <i></i></span><span>দীর্ঘদিনের সমস্যা <i></i></span><span>হঠাৎ দেখা দেওয়া সমস্যা <i></i></span><span>নিউ বাস টার্মিনাল, রাজশাহী <i></i></span>
-</div></div>
-
+  <figure class="v2-photo-card">
+    <div class="ph">
+      <img src="assets/practitioner.webp" alt="মোঃ আশরাফুল ইসলাম — Homeopath (DHMC), Good Life Homeo Care" width="800" height="800" fetchpriority="high">
+      <div class="v2-rating-badge"><span class="g">G</span><span><span class="s">★★★★★</span><span class="t">৫.০ · ৪টি Google রিভিউ</span></span></div>
+    </div>
+    <figcaption class="v2-caption">
+      <div><div class="name">মোঃ আশরাফুল ইসলাম</div><div class="title">Homeopath (DHMC)</div></div>
+      <div class="v2-avail"><b><span class="dot" id="openDot"></span><span id="openText">চেম্বার খোলা</span></b>শনি–বৃহস্পতি<br>সকাল ৯টা – বিকেল ৫টা</div>
+    </figcaption>
+  </figure>
+</div></section>
+<section class="v2-trust" aria-label="চেম্বারের তথ্য এক নজরে"><div class="wrap v2-trust-grid">
+  <div class="v2-trust-item"><div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0a5568" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div><div><div class="tt">সরাসরি চেম্বার</div><div class="td">নিউ বাস টার্মিনাল, রাজশাহী</div></div></div>
+  <div class="v2-trust-item"><div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0a5568" stroke-width="2" aria-hidden="true"><rect x="2.5" y="5" width="13" height="12" rx="2"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></svg></div><div><div class="tt">অনলাইন পরামর্শ</div><div class="td">সারা দেশ থেকে WhatsApp-এ</div></div></div>
+  <div class="v2-trust-item"><div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0a5568" stroke-width="2" aria-hidden="true"><path d="M9 3h6M10 3v5.5L5.8 18a2.4 2.4 0 0 0 2.1 3.5h8.2A2.4 2.4 0 0 0 18.2 18L14 8.5V3"/><path d="M7.5 14h9"/></svg></div><div><div class="tt">আলাদা ওষুধ তৈরি</div><div class="td">প্রতিটি রোগীর জন্য পৃথকভাবে</div></div></div>
+  <div class="v2-trust-item"><div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0a5568" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><div><div class="tt">ফি ১০০০ টাকা</div><div class="td">পরামর্শ + ১ মাসের ওষুধসহ</div></div></div>
+</div></section>
 
 <section class="practitioner" id="practitioner" aria-labelledby="practitioner-title"><div class="wrap">
   <div class="practitioner-card">
@@ -905,7 +995,7 @@ mainNav.addEventListener("click",function(e){if(e.target.tagName==="A"){mainNav.
  var dayMap={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},today=dayMap[wd];
  var isOpen=today!==5&&hour>=9&&hour<17;
  var dot=document.getElementById("openDot"),txt=document.getElementById("openText"),ts=document.getElementById("todayStatus");
- var msg=isOpen?"এখন খোলা আছে · বিকেল ৫টা পর্যন্ত":today===5?"আজ শুক্রবার — সাপ্তাহিক বন্ধ · আগামীকাল সকাল ৯টায় খুলবে":hour<9?"এখন বন্ধ · আজ সকাল ৯টায় খুলবে":"এখন বন্ধ · আগামীকাল সকাল ৯টায় খুলবে";
+ var msg=isOpen?"এখন খোলা · ৫টা পর্যন্ত":today===5?"আজ বন্ধ (শুক্রবার)":hour<9?"এখন বন্ধ · ৯টায় খুলবে":"এখন বন্ধ · কাল ৯টায় খুলবে";
  txt.textContent=msg;if(ts)ts.textContent=msg;
  if(!isOpen)dot.classList.add("closed");
  document.querySelectorAll("#hoursTable tr").forEach(function(tr){if(parseInt(tr.getAttribute("data-day"),10)===today)tr.classList.add("today");});
